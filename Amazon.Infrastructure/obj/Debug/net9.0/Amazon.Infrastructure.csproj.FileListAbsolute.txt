@@ -1,0 +1,17 @@
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\bin\Debug\net9.0\Amazon.Infrastructure.deps.json
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\bin\Debug\net9.0\Amazon.Infrastructure.runtimeconfig.json
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\bin\Debug\net9.0\Amazon.Infrastructure.dll
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\bin\Debug\net9.0\Amazon.Infrastructure.pdb
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\bin\Debug\net9.0\Amazon.Core.dll
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\bin\Debug\net9.0\Amazon.Core.pdb
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.AssemblyInfo.cs
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.I.A79424F2.Up2Date
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.dll
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\refint\Amazon.Infrastructure.dll
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.pdb
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.genruntimeconfig.cache
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\ref\Amazon.Infrastructure.dll
