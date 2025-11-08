@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Amazon.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2120e5ac6f7e0bfe7827bb7732bf6e0c7c3a33e8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+69a68ea8ae7f1e0efb90aaf74e051dbe412c4466")]
 [assembly: System.Reflection.AssemblyProductAttribute("Amazon.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Amazon.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

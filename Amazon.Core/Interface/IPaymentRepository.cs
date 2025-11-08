@@ -7,13 +7,13 @@ using System.Threading.Tasks;
 
 namespace Amazon.Core.Interface
 {
-    public interface IPaymentRepository
+    public interface IPaymentRepository : IBaseRepository<Payment>
     {
         Task<IEnumerable<Payment>> GetAllAsync();
         Task<Payment> GetByIdAsync(int id);
         Task<Payment> GetByOrderIdAsync(int orderId);
-        Task AddAsync(Payment payment);
-        Task UpdateAsync(Payment payment);    // ← Cambiado a Task
-        Task DeleteAsync(Payment payment);
+        //Task AddAsync(Payment payment);
+        //Task UpdateAsync(Payment payment);    
+        //Task DeleteAsync(Payment payment);
     }
 }

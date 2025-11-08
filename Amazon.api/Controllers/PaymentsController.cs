@@ -34,22 +34,8 @@ namespace Amazon.api.Controllers
         {
             try
             {
-                var validationRequest = new GetByIdRequest { Id = id };
-                var validationResult = await _validationService.ValidateAsync(validationRequest);
-
-                if (!validationResult.IsValid)
-                {
-                    return BadRequest(new ApiResponse<object>(new
-                    {
-                        Message = "Error de validación del ID",
-                        Errors = validationResult.Errors
-                    }));
-                }
-
                 var payment = await _paymentRepository.GetByIdAsync(id);
-                if (payment == null)
-                    return NotFound(new ApiResponse<string>("Pago no encontrado"));
-
+                
                 var paymentDto = _mapper.Map<PaymentDto>(payment);
                 return Ok(new ApiResponse<PaymentDto>(paymentDto));
             }
@@ -64,22 +50,8 @@ namespace Amazon.api.Controllers
         public async Task<IActionResult> GetPaymentByOrderId(int orderId)
         {
             try
-            {
-                var validationRequest = new GetByIdRequest { Id = orderId };
-                var validationResult = await _validationService.ValidateAsync(validationRequest);
-
-                if (!validationResult.IsValid)
-                {
-                    return BadRequest(new ApiResponse<object>(new
-                    {
-                        Message = "Error de validación del ID de orden",
-                        Errors = validationResult.Errors
-                    }));
-                }
-
+            { 
                 var payment = await _paymentRepository.GetByOrderIdAsync(orderId);
-                if (payment == null)
-                    return NotFound(new ApiResponse<string>("No se encontró pago para esta orden"));
 
                 var paymentDto = _mapper.Map<PaymentDto>(payment);
                 return Ok(new ApiResponse<PaymentDto>(paymentDto));

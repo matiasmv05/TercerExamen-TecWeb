@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "PvyjdhOQ/IM=",
+  "dgSpecHash": "NrzVQGTbc8o=",
   "success": true,
-  "projectFilePath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Amazon.Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Infrastructure\\Amazon.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\windows11\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\windows11\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\windows11\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
+    "C:\\Users\\windows11\\.nuget\\packages\\dapper\\2.1.66\\dapper.2.1.66.nupkg.sha512",
     "C:\\Users\\windows11\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
     "C:\\Users\\windows11\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.0.0\\fluentvalidation.dependencyinjectionextensions.12.0.0.nupkg.sha512",
     "C:\\Users\\windows11\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

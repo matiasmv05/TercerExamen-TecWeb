@@ -6,14 +6,14 @@ using System.Threading.Tasks;
 
 namespace Amazon.Core.Entities
 {
-    public partial class User
+    public partial class User : BaseEntity
     {
         public int Id { get; set; }
         public string Name { get; set; }
         public string Email { get; set; }
-        public decimal Billetera { get; set; } = 0m;
+        public decimal? Billetera { get; set; } = 0m;
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
-        public ICollection<Product> Products { get; set; } = new List<Product>();
-        public ICollection<Order> Orders { get; set; } = new List<Order>();
+        public virtual ICollection<Product> Products { get; set; } = new List<Product>();
+        public virtual ICollection<Order> Orders { get; set; } = new List<Order>();
     }
 }

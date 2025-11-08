@@ -1,36 +1,33 @@
-﻿using Amazon.Core.Entities;
+﻿using Amazon.Core.CustomEntities;
+using Amazon.Core.Entities;
+using Amazon.Core.Exceptions;
+using System.Net;
 using Amazon.Core.Interface;
-using Amazon.Core.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Data.Common;
-using System.Linq;
-using System.Reflection.Metadata.Ecma335;
-using System.Text;
-using System.Threading.Tasks;
-using System.Transactions;
 
 namespace Amazon.Core.Services
 {
     public class OrderService : IOrderService
     {
-        private readonly IOrderRepository _orderRepository;
-        private readonly IUserRepository _userRepository;
-        private readonly IProductRepository _productRepository;
-        private readonly IPaymentRepository _paymentRepository;
+        //private readonly IOrderRepository _orderRepository;
+        //private readonly IUserRepository _userRepository;
+        //private readonly IProductRepository _productRepository;
+        //private readonly IPaymentRepository _paymentRepository;
+
+        public readonly IUnitOfWork _unitOfWork;
 
 
         public OrderService(
-            IOrderRepository orderRepository,
-            IUserRepository userRepository,
-            IProductRepository productRepository,
-            IPaymentRepository paymentRepository)
-        {
-            _orderRepository = orderRepository;
-            _userRepository = userRepository;
-            _productRepository = productRepository;
-            _paymentRepository = paymentRepository;
-
+            //IOrderRepository orderRepository,
+            //IUserRepository userRepository,
+            //IProductRepository productRepository,
+            //IPaymentRepository paymentRepository)
+             IUnitOfWork unitOfWork)
+            {
+            //_orderRepository = orderRepository;
+            //_userRepository = userRepository;
+            //_productRepository = productRepository;
+            //_paymentRepository = paymentRepository;
+            _unitOfWork = unitOfWork;
         }
 
        
@@ -38,7 +35,7 @@ namespace Amazon.Core.Services
 
         public async Task<IEnumerable<Order>> GetAllOrderAsync()
         {
-            return await _orderRepository.GetAllAsync();
+            return await _unitOfWork.OrderRepository.GetAll();
         }
 
         /// //////////////////////////////////////////////////////////////////
@@ -46,159 +43,154 @@ namespace Amazon.Core.Services
 
         public async Task<Order> GetByIdOrderAsync(int id)
         {
-            return await _orderRepository.GetByIdAsync(id);
+            return await _unitOfWork.OrderRepository.GetByIdAsync(id);
         }
 
         /// //////////////////////////////////////////////////////////////////
 
         public async Task<Order> GetUserCartAsync(int userId)
         {
-            return await _orderRepository.GetUserCartAsync(userId);
+            return await _unitOfWork.OrderRepository.GetUserCartAsync(userId);
         }
 
         public async Task InsertAsync(Order order)
         {
-            await _orderRepository.AddAsync(order);
+
+                await _unitOfWork.OrderRepository.Add(order);
+                await _unitOfWork.SaveChangesAsync();
+
+
         }
 
         public async Task UpdateAsync(Order order)  
         {
-            await _orderRepository.UpdateAsync(order);  
+            await _unitOfWork.OrderRepository.Update(order);
+            await _unitOfWork.SaveChangesAsync();
+
         }
 
         public async Task DeleteAsync(Order order)  
         {
-            await _orderRepository.DeleteAsync(order);  
+            await _unitOfWork.OrderRepository.Delete(order.Id);
+            await _unitOfWork.SaveChangesAsync();
+
         }
 
-        public async Task AddToCartAsync(int userId, int productId, int quantity)
+        public async Task<User> GetByIdUserAsync(int id)
         {
-            if (quantity <= 0)
-                throw new ArgumentException("La cantidad debe ser mayor a 0");
-
-            var cart = await _orderRepository.GetUserCartAsync(userId);
-            if (cart == null)
-            {
-                cart = new Order { UserId = userId, Status = "Cart" };
-                await _orderRepository.AddAsync(cart);
-                // Recargar el carrito para obtener el ID generado
-                cart = await _orderRepository.GetUserCartAsync(userId);
-            }
-
-            var product = await _productRepository.GetByIdAsync(productId);
-            if (product == null)
-                throw new Exception("Producto no encontrado");
-
-            if (product.Stock < quantity)
-                throw new Exception($"Stock insuficiente. Disponible: {product.Stock}");
-
-            var existingItem = await _orderRepository.GetOrderItemAsync(cart.Id, productId);
-
-            if (existingItem != null)
-            {
-                existingItem.Quantity += quantity;
-            }
-            else
-            {
-                cart.OrderItems.Add(new Order_Item
-                {
-                    ProductId = productId,
-                    Quantity = quantity,
-                    UnitPrice = product.Price
-                });
-            }
-
-            await _orderRepository.UpdateAsync(cart);
+            return await _unitOfWork.UserRepository.GetById(id);
         }
 
-        public async Task RemoveFromCartAsync(int userId, int productId)
+        public async Task<Product> GetByIdProductAsync(int id)
         {
-            var cart = await _orderRepository.GetUserCartAsync(userId);
-            if (cart != null)
-            {
-                var item = await _orderRepository.GetOrderItemAsync(cart.Id, productId);
-                if (item != null)
-                {
-                    cart.OrderItems.Remove(item);
-                    await _orderRepository.UpdateAsync(cart); 
-                }
-            }
+            return await _unitOfWork.ProductRepository.GetById(id);
         }
 
-        public async Task<Order> CheckoutAsync(int userId)
+        public async Task UpdateUserAsync(User user)
         {
-            var cart = await _orderRepository.GetUserCartAsync(userId);
-            if (cart == null || !cart.OrderItems.Any())
-                throw new Exception("Carrito vacío");
+            await _unitOfWork.UserRepository.Update(user);
+            await _unitOfWork.SaveChangesAsync();
 
-            cart.Status = "Pending";
-            cart.TotalAmount = cart.OrderItems.Sum(oi => oi.Quantity * oi.UnitPrice);
+        }
 
-            await _orderRepository.UpdateAsync(cart); 
-            return cart;
+        public async Task UpdateProductAsync(Product product)
+        {
+            await _unitOfWork.ProductRepository.Update(product);
+            await _unitOfWork.SaveChangesAsync();
+
+        }
+
+        public async Task AddPayment(Payment payment)
+        {
+            await _unitOfWork.PaymentRepository.Add(payment);
+            await _unitOfWork.SaveChangesAsync();
+
+        }
+
+        public async Task CreatedOrder(Order order)
+        {
+            var user= await GetByIdUserAsync(order.UserId);
+            order.User = user;
+            foreach (var item in order.OrderItems)
+            {
+                var product = await GetByIdProductAsync(item.ProductId);
+                item.UnitPrice = product.Price;
+            }
+            await InsertAsync(order);
+        }
+
+        public async Task InsertProductIntoCart(Order_Item orderItem)
+        {
+            await _unitOfWork.OrderItemRepository.AddProductIntoCart(orderItem);
+        }
+
+        public async Task UpdateUser(User user)
+        {
+            await _unitOfWork.UserRepository.Update(user);
+            await _unitOfWork.SaveChangesAsync();
+
+        }
+
+        public async Task DeleteItemAsync(Order_Item order)
+        {
+            await _unitOfWork.OrderItemRepository.DeleteItemAsync(order);
+            await _unitOfWork.SaveChangesAsync();
+
+        }
+
+        public async Task<Order_Item> GetOrderItemAsync(int orderId, int productId)
+        {
+            return await _unitOfWork.OrderItemRepository.GetOrderItemAsync(orderId, productId);
         }
 
         public async Task<Payment> ProcessPaymentAsync(int userId)
         {
-            // 1. Obtener el carrito del usuario
-            var cart = await _orderRepository.GetUserCartAsync(userId);
-            if (cart == null || !cart.OrderItems.Any())
-                throw new Exception("El carrito está vacío");
 
-            // 2. Obtener usuario y calcular total
-            var user = await _userRepository.GetByIdAsync(userId);
-            var totalAmount = cart.OrderItems.Sum(item => item.Quantity * item.UnitPrice);
+                // 1. Obtener el carrito del usuario
+                var cart = await GetUserCartAsync(userId);
 
-            // 3. Validar saldo
-            if (user.Billetera < totalAmount)
-                throw new Exception($"Saldo insuficiente" );
+                // 2. Obtener usuario y calcular total
+                var user = await GetByIdUserAsync(userId);
+                var totalAmount = cart.OrderItems.Sum(item => item.Subtotal);
 
-            // 4. Validar stock
-            foreach (var item in cart.OrderItems)
-            {
-                var product = await _productRepository.GetByIdAsync(item.ProductId);
-                if (product.Stock < item.Quantity)
-                    throw new Exception($"Stock insuficiente para {product.Name}. Disponible: {product.Stock}, Solicitado: {item.Quantity}");
-            }
+                // 5. Validar stock
+                foreach (var item in cart.OrderItems)
+                {
+                    var product = await GetByIdProductAsync(item.ProductId);
+                    if (product.Stock < item.Quantity)
+                        throw new Exception($"Stock insuficiente para {product.Name}. Disponible: {product.Stock}, Solicitado: {item.Quantity}");
+                }
 
-            // 5. Crear el pago
-            var payment = new Payment
-            {
-                OrderId = cart.Id,
-                TotalAmount = totalAmount,
-                Status = "Completed",
-                CreatedAt = DateTime.UtcNow
-            };
-            await _paymentRepository.AddAsync(payment);
+                // 6. Crear el pago
+                var payment = new Payment
+                {
+                    OrderId = cart.Id,
+                    Status = "Completed",
+                    TotalAmount = totalAmount,
+                    CreatedAt = DateTime.UtcNow,
+                    Order = cart
+                };
+                await AddPayment(payment);
 
-            // 6. Descontar del saldo
-            user.Billetera -= totalAmount;
-            await _userRepository.UpdateAsync(user);
+                // 7. Descontar del saldo
+                user.Billetera -= totalAmount;
+                await UpdateUserAsync(user);
 
-            // 7. Actualizar stock
-            foreach (var item in cart.OrderItems)
-            {
-                var product = await _productRepository.GetByIdAsync(item.ProductId);
-                product.Stock -= item.Quantity;
-                await _productRepository.UpdateAsync(product);
-            }
+                // 8. Actualizar stock
+                foreach (var item in cart.OrderItems)
+                {
+                    var product = await GetByIdProductAsync(item.ProductId);
+                    product.Stock -= item.Quantity;
+                    await UpdateProductAsync(product);
+                }
 
-            // 8. Cambiar estado
-            cart.Status = "Paid";
-            cart.UpdatedAt = DateTime.UtcNow;
-            await _orderRepository.UpdateAsync(cart);
+                // 9. Cambiar estado de la orden a "Paid"
+                cart.Status = "Paid";
+                cart.UpdatedAt = DateTime.UtcNow;
+                await UpdateAsync(cart);
 
-            // 9. Crear nuevo carrito vacío
-            var newCart = new Order
-            {
-                UserId = userId,
-                Status = "Cart",
-                UpdatedAt = DateTime.UtcNow
-            };
-            await _orderRepository.AddAsync(newCart);
+                return payment;
 
-            return payment;
         }
-
     }
 }

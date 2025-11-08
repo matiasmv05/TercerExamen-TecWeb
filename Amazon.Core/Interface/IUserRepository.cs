@@ -7,14 +7,14 @@ using System.Threading.Tasks;
 
 namespace Amazon.Core.Interface
 {
-    public interface IUserRepository
+    public interface IUserRepository : IBaseRepository<User>
     {
-        Task<User> GetByIdAsync(int id);
+        //Task<User> GetByIdAsync(int id);
         Task<User> GetByEmailAsync(string email);
-        Task<IEnumerable<User>> GetAllAsync();
-        Task AddAsync(User user);
-        Task UpdateAsync(User user);    
-        Task DeleteAsync(User user);
+        //Task<IEnumerable<User>> GetAllAsync();
+        //Task AddAsync(User user);
+        //Task UpdateAsync(User user);    
+        //Task DeleteAsync(User user);
         Task UpdateWalletAsync(int userId, decimal amount);
     }
 }

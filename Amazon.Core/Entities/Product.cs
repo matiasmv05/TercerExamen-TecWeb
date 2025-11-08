@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Amazon.Core.Entities
 {
-    public partial class Product
+    public partial class Product:BaseEntity
     {
         public int Id { get; set; }
         public string Name { get; set; }
@@ -17,7 +17,7 @@ namespace Amazon.Core.Entities
         public int SellerId { get; set; }
         public string? ImageUrl { get; set; }
         public DateTime? CreatedAt { get; set; } = DateTime.UtcNow;
-        public User? Seller { get; set; }
-        public ICollection<Order_Item> OrderItems { get; set; } = new List<Order_Item>();
+        public virtual User? Seller { get; set; }
+        public virtual ICollection<Order_Item> OrderItems { get; set; } = new List<Order_Item>();
     }
 }

@@ -33,7 +33,7 @@ namespace Amazon.Infrastructure
                 var validatorType = typeof(IValidator<>).MakeGenericType(argumentType);
                 var validator = _serviceProvider.GetService(validatorType);
 
-                if (validator == null) continue; // No hay validador, saltar
+                if (validator == null) continue;  
 
                 try
                 {

@@ -28,10 +28,10 @@ namespace Amazon.Infrastructure.Data.Configuration
                 .OnDelete(DeleteBehavior.ClientSetNull)
                 .HasConstraintName("FK_OrderItem_Product");
 
-            builder.HasOne(d => d.Order)
+            builder.HasOne(d => d.order)
             .WithMany(p => p.OrderItems)
             .HasForeignKey(d => d.OrderId)
-            .OnDelete(DeleteBehavior.Cascade)  // ← CAMBIAR A Cascade
+            .OnDelete(DeleteBehavior.Cascade)  
             .HasConstraintName("FK_OrderItem_Order");
         }
     }

@@ -13,14 +13,11 @@ namespace Amazon.Infrastructure.Validators
         public OrderDtoValidator()
         {
             RuleFor(x => x.TotalAmount)
-                .GreaterThanOrEqualTo(0).WithMessage("El total debe ser mayor o igual a 0")
-                .LessThan(1000000).WithMessage("El total no puede ser mayor a 1,000,000");
-
-            RuleFor(x => x.Status)
-                .NotEmpty().WithMessage("El estado es requerido")
-                .Must(BeValidStatus).WithMessage("Estado no válido. Valores permitidos: Cart, Pending, Paid, Cancelled");
+                .GreaterThanOrEqualTo(0).WithMessage("El total debe ser mayor o igual a 0");
 
             RuleForEach(x => x.OrderItems).SetValidator(new OrderItemDtoValidator());
+
+                
         }
 
         private bool BeValidStatus(string status)

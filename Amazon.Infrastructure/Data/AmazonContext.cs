@@ -22,7 +22,14 @@ namespace Amazon.Infrastructure.Data
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
+            modelBuilder.Entity<Order>()
+            .Ignore(o => o.TotalAmount);
+
+            modelBuilder.Entity<Payment>()
+           .Ignore(p => p.TotalAmount);
         }
+
+
     }
        
     }

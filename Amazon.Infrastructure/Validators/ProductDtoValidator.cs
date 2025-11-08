@@ -29,6 +29,10 @@ namespace Amazon.Infrastructure.Validators
                 .Must(UrlImagenValida).When(x => !string.IsNullOrEmpty(x.ImageUrl))
                 .WithMessage("La URL de la imagen no es válida")
                 .MaximumLength(500).WithMessage("La URL de la imagen es demasiado larga");
+            RuleFor(x => x.stock)
+                 .NotEmpty().WithMessage("La descripción es requerida")
+                 .GreaterThan(0).WithMessage("tiene que pedir al menos un producto");
+
         }
 
         private bool UrlImagenValida(string url)

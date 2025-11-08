@@ -15,3 +15,4 @@ C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\D
 C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.pdb
 C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.genruntimeconfig.cache
 C:\Users\windows11\Desktop\4 Semestre\TEC WEB\AMAZON\Amazon.Infrastructure\obj\Debug\net9.0\ref\Amazon.Infrastructure.dll
+C:\Users\windows11\Desktop\4 Semestre\TEC WEB\Amazon\Amazon.Infrastructure\obj\Debug\net9.0\Amazon.Infrastructure.sourcelink.json

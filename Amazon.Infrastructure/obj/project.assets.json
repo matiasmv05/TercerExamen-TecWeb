@@ -63,6 +63,19 @@
           }
         }
       },
+      "Dapper/2.1.66": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/Dapper.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/Dapper.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "FluentValidation/12.0.0": {
         "type": "package",
         "compile": {
@@ -2096,6 +2109,25 @@
         "azureicon.png",
         "lib/netstandard2.0/Azure.Identity.dll",
         "lib/netstandard2.0/Azure.Identity.xml"
+      ]
+    },
+    "Dapper/2.1.66": {
+      "sha512": "/q77jUgDOS+bzkmk3Vy9SiWMaetTw+NOoPAV0xPBsGVAyljd5S6P+4RUW7R3ZUGGr9lDRyPKgAMj2UAOwvqZYw==",
+      "type": "package",
+      "path": "dapper/2.1.66",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Dapper.png",
+        "dapper.2.1.66.nupkg.sha512",
+        "dapper.nuspec",
+        "lib/net461/Dapper.dll",
+        "lib/net461/Dapper.xml",
+        "lib/net8.0/Dapper.dll",
+        "lib/net8.0/Dapper.xml",
+        "lib/netstandard2.0/Dapper.dll",
+        "lib/netstandard2.0/Dapper.xml",
+        "readme.md"
       ]
     },
     "FluentValidation/12.0.0": {
@@ -5545,6 +5577,7 @@
     "net9.0": [
       "Amazon.Core >= 1.0.0",
       "AutoMapper >= 12.0.1",
+      "Dapper >= 2.1.66",
       "FluentValidation >= 12.0.0",
       "FluentValidation.DependencyInjectionExtensions >= 12.0.0",
       "Microsoft.AspNetCore.Mvc.Abstractions >= 2.3.0",
@@ -5560,11 +5593,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Amazon.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Infrastructure\\Amazon.Infrastructure.csproj",
       "projectName": "Amazon.Infrastructure",
-      "projectPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Amazon.Infrastructure.csproj",
+      "projectPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Infrastructure\\Amazon.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\windows11\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -5586,8 +5619,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Amazon.Core.csproj": {
-              "projectPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Amazon.Core.csproj"
+            "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Core\\Amazon.Core.csproj": {
+              "projectPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Core\\Amazon.Core.csproj"
             }
           }
         }
@@ -5611,6 +5644,10 @@
           "AutoMapper": {
             "target": "Package",
             "version": "[12.0.1, )"
+          },
+          "Dapper": {
+            "target": "Package",
+            "version": "[2.1.66, )"
           },
           "FluentValidation": {
             "target": "Package",

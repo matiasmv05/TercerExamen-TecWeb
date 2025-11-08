@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Amazon.Core.csproj": {}
+    "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Core\\Amazon.Core.csproj": {}
   },
   "projects": {
-    "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Amazon.Core.csproj": {
+    "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Core\\Amazon.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Amazon.Core.csproj",
+        "projectUniqueName": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Core\\Amazon.Core.csproj",
         "projectName": "Amazon.Core",
-        "projectPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Amazon.Core.csproj",
+        "projectPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Core\\Amazon.Core.csproj",
         "packagesPath": "C:\\Users\\windows11\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\obj\\",
+        "outputPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -34,9 +34,9 @@ namespace Amazon.api.Controllers
         {
             try
             {
-                var users = await _userRepository.GetAllAsync();
-                var usersDto = _mapper.Map<IEnumerable<UserDto>>(users);
-                var response = new ApiResponse<IEnumerable<UserDto>>(usersDto);
+                var users = await _userRepository.GetAll();
+                var userDtos = _mapper.Map<IEnumerable<UserDto>>(users);
+                var response = new ApiResponse<IEnumerable<UserDto>>(userDtos);
                 return Ok(response);
             }
             catch (Exception ex)
@@ -64,9 +64,7 @@ namespace Amazon.api.Controllers
                 }
                 #endregion
 
-                var user = await _userRepository.GetByIdAsync(id);
-                if (user == null)
-                    return NotFound("Usuario no encontrado");
+                var user = await _userRepository.GetById(id);
 
                 var userDto = _mapper.Map<UserDto>(user);
                 var response = new ApiResponse<UserDto>(userDto);
@@ -96,34 +94,14 @@ namespace Amazon.api.Controllers
 
                 // Validar si el email ya existe
                 var existingUser = await _userRepository.GetByEmailAsync(userDto.Email);
-                if (existingUser != null)
-                {
-                    return BadRequest(new ApiResponse<object>(new
-                    {
-                        Message = "El email ya está registrado"
-                    }));
-                }
+                
                 #endregion
 
                 var user = _mapper.Map<User>(userDto);
-                await _userRepository.AddAsync(user);
+                await _userRepository.Add(user);
 
-                var savedUser = await _userRepository.GetByEmailAsync(user.Email);
-                if (savedUser == null)
-                    throw new Exception("Error al crear el usuario");
 
-              
-                var cart = new Order
-                {
-                    UserId = savedUser.Id, 
-                    Status = "Cart",
-                    TotalAmount = 0m,
-                    UpdatedAt = DateTime.UtcNow
-                };
-
-                await _orderRepository.AddAsync(cart);
-
-                var response = new ApiResponse<User>(savedUser);
+                var response = new ApiResponse<User>(user);
                 return Ok(response);
             }
             catch (Exception ex)
@@ -141,7 +119,7 @@ namespace Amazon.api.Controllers
                 if (id != userDto.Id)
                     return BadRequest("El Id del Usuario no coincide");
 
-                var user = await _userRepository.GetByIdAsync(id);
+                var user = await _userRepository.GetById(id);
                 if (user == null)
                     return NotFound("Usuario no encontrado");
 
@@ -155,7 +133,7 @@ namespace Amazon.api.Controllers
                 #endregion
 
                 _mapper.Map(userDto, user);
-                await _userRepository.UpdateAsync(user);
+                await _userRepository.Update(user);
 
                 var response = new ApiResponse<User>(user);
                 return Ok(response);
@@ -171,11 +149,11 @@ namespace Amazon.api.Controllers
         {
             try
             {
-                var user = await _userRepository.GetByIdAsync(id);
+                var user = await _userRepository.GetById(id);
                 if (user == null)
                     return NotFound("Usuario no encontrado");
 
-                await _userRepository.DeleteAsync(user);
+                await _userRepository.Delete(user.Id);
                 return NoContent();
             }
             catch (Exception ex)
@@ -203,7 +181,7 @@ namespace Amazon.api.Controllers
                 }
                 #endregion
 
-                var user = await _userRepository.GetByIdAsync(id);
+                var user = await _userRepository.GetById(id);
                 if (user == null)
                     return NotFound("Usuario no encontrado");
 
@@ -215,26 +193,22 @@ namespace Amazon.api.Controllers
             }
         }
         [HttpPost("{id}/billetera/llenar/{amount}")]
-        public async Task<IActionResult> DebugWallet(int id, decimal amount)
+        public async Task<IActionResult> Wallet(int id, decimal amount)
         {
             try
             {
 
                 // 1. Verificar usuario
-                var user = await _userRepository.GetByIdAsync(id);
+                var user = await _userRepository.GetById(id);
 
                 // 2. Intentar actualizar
                 await _userRepository.UpdateWalletAsync(id, amount);
 
                 // 3. Verificar resultado
-                var updatedUser = await _userRepository.GetByIdAsync(id);
+                var UserWallet = await _userRepository.GetById(id);
+                var userResponse = new ApiResponse<User>(UserWallet);
 
-                return Ok(new
-                {
-                    Nombre = user.Name,
-                    Monto = amount,
-                    NewBalance = updatedUser?.Billetera
-                });
+                return Ok(userResponse);
             }
             catch (Exception ex)
             {

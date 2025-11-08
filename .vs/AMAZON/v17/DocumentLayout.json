@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|solutionrelative:amazon.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|solutionrelative:amazon.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.core\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|solutionrelative:amazon.core\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,52 +23,16 @@
       "RelativeMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|solutionrelative:amazon.core\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.infrastructure\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|solutionrelative:amazon.infrastructure\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.core\\interface\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|solutionrelative:amazon.core\\interface\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\amazon.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\amazon.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\controllers\\productscontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\controllers\\productscontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.core\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|solutionrelative:amazon.core\\interface\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.infrastructure\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|solutionrelative:amazon.infrastructure\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.core\\interface\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DF95315F-5DF0-43B3-8561-B59327ED7FF3}|Amazon.Core\\Amazon.Core.csproj|solutionrelative:amazon.core\\interface\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.infrastructure\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BB63972-32E8-427E-942C-F1EAD6CA7AA2}|Amazon.Infrastructure\\Amazon.Infrastructure.csproj|solutionrelative:amazon.infrastructure\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|c:\\users\\windows11\\desktop\\4 semestre\\tec web\\amazon\\amazon.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1C6C07A2-A7B1-4722-93E3-E0084F16281B}|Amazon.api\\Amazon.api.csproj|solutionrelative:amazon.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,118 +42,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "Amazon.Infrastructure\\Repositories\\ProductRepository.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\ProductRepository.cs",
-              "RelativeToolTip": "Amazon.Infrastructure\\Repositories\\ProductRepository.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBcAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T18:23:22.738Z",
-              "EditorCaption": ""
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "Amazon.Infrastructure\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "Amazon.Infrastructure\\Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Amazon.Core\\Interface\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderService.cs",
+              "RelativeToolTip": "Amazon.Core\\Interface\\IOrderService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T18:23:21.389Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PaymentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
-              "RelativeDocumentMoniker": "Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
-              "RelativeToolTip": "Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T18:23:17.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "WeatherForecast.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\WeatherForecast.cs",
-              "RelativeDocumentMoniker": "Amazon.api\\WeatherForecast.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\WeatherForecast.cs",
-              "RelativeToolTip": "Amazon.api\\WeatherForecast.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T18:20:36.588Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "PaymentsController.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\PaymentsController.cs",
-              "RelativeDocumentMoniker": "Amazon.api\\Controllers\\PaymentsController.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\PaymentsController.cs",
-              "RelativeToolTip": "Amazon.api\\Controllers\\PaymentsController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T17:50:13.45Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "UsersController.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\UsersController.cs",
-              "RelativeDocumentMoniker": "Amazon.api\\Controllers\\UsersController.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\UsersController.cs",
-              "RelativeToolTip": "Amazon.api\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAANkAAAAAAAAAAADwv/UAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:42:14.458Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IOrderRepository.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderRepository.cs",
-              "RelativeDocumentMoniker": "Amazon.Core\\Interface\\IOrderRepository.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderRepository.cs",
-              "RelativeToolTip": "Amazon.Core\\Interface\\IOrderRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T15:01:03.087Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Program.cs",
-              "RelativeDocumentMoniker": "Amazon.api\\Program.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Program.cs",
-              "RelativeToolTip": "Amazon.api\\Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAADAAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T17:27:12.379Z",
+              "WhenOpened": "2025-11-08T05:04:59.98Z",
               "EditorCaption": ""
             },
             {
@@ -200,22 +69,22 @@
               "RelativeDocumentMoniker": "Amazon.Core\\Services\\OrderService.cs",
               "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Services\\OrderService.cs",
               "RelativeToolTip": "Amazon.Core\\Services\\OrderService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAJEAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:39:24.364Z",
+              "WhenOpened": "2025-11-08T05:01:14.534Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MappingProfile.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Mappings\\MappingProfile.cs",
-              "RelativeDocumentMoniker": "Amazon.Infrastructure\\Mappings\\MappingProfile.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Mappings\\MappingProfile.cs",
-              "RelativeToolTip": "Amazon.Infrastructure\\Mappings\\MappingProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "Amazon.Infrastructure\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAADMAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:50:43.607Z",
+              "WhenOpened": "2025-11-08T04:58:45.17Z",
               "EditorCaption": ""
             },
             {
@@ -226,84 +95,61 @@
               "RelativeDocumentMoniker": "Amazon.Infrastructure\\Repositories\\OrderRepository.cs",
               "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\Repositories\\OrderRepository.cs",
               "RelativeToolTip": "Amazon.Infrastructure\\Repositories\\OrderRepository.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:56:40.869Z",
+              "WhenOpened": "2025-11-08T04:55:59.646Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 5,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Amazon.Core\\Interface\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderRepository.cs",
+              "RelativeToolTip": "Amazon.Core\\Interface\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T04:54:57.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "OrdersController.cs",
               "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\OrdersController.cs",
               "RelativeDocumentMoniker": "Amazon.api\\Controllers\\OrdersController.cs",
               "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\OrdersController.cs",
               "RelativeToolTip": "Amazon.api\\Controllers\\OrdersController.cs",
-              "ViewState": "AgIAAH8BAAAAAAAAAAAAANEAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAywNIAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:42:30.021Z",
+              "WhenOpened": "2025-11-08T04:54:00.209Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "IOrderService.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderService.cs",
-              "RelativeDocumentMoniker": "Amazon.Core\\Interface\\IOrderService.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IOrderService.cs",
-              "RelativeToolTip": "Amazon.Core\\Interface\\IOrderService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAowA8AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:39:59.653Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProductsControllercs.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\ProductsControllercs.cs",
-              "RelativeDocumentMoniker": "Amazon.api\\Controllers\\ProductsControllercs.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Controllers\\ProductsControllercs.cs",
-              "RelativeToolTip": "Amazon.api\\Controllers\\ProductsControllercs.cs",
-              "ViewState": "AgIAABQBAAAAAAAAAAAAACMBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T15:06:37.587Z",
+              "DocumentIndex": 6,
+              "Title": "Amazon.api.csproj",
+              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.api\\Amazon.api.csproj",
+              "RelativeDocumentMoniker": "Amazon.api\\Amazon.api.csproj",
+              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\Amazon\\Amazon.api\\Amazon.api.csproj",
+              "RelativeToolTip": "Amazon.api\\Amazon.api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T04:50:32.097Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "UserDto.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\DTOs\\UserDto.cs",
-              "RelativeDocumentMoniker": "Amazon.Infrastructure\\DTOs\\UserDto.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\DTOs\\UserDto.cs",
-              "RelativeToolTip": "Amazon.Infrastructure\\DTOs\\UserDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T16:58:39.101Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IPaymentRepository.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IPaymentRepository.cs",
-              "RelativeDocumentMoniker": "Amazon.Core\\Interface\\IPaymentRepository.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Core\\Interface\\IPaymentRepository.cs",
-              "RelativeToolTip": "Amazon.Core\\Interface\\IPaymentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T15:02:54.17Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "OrderItemDto.cs",
-              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\DTOs\\OrderItemDto.cs",
-              "RelativeDocumentMoniker": "Amazon.Infrastructure\\DTOs\\OrderItemDto.cs",
-              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.Infrastructure\\DTOs\\OrderItemDto.cs",
-              "RelativeToolTip": "Amazon.Infrastructure\\DTOs\\OrderItemDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T14:50:13.594Z"
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Amazon.api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\windows11\\Desktop\\4 Semestre\\TEC WEB\\AMAZON\\Amazon.api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Amazon.api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T04:50:10.172Z"
             }
           ]
         }

@@ -11,6 +11,38 @@
   },
   {
     "ContainingType": "Amazon.Api.Controllers.OrdersController",
+    "Method": "CreateSimpleOrder",
+    "RelativePath": "api/Orders",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CrearOrden",
+        "Type": "Amazon.Core.CustomEntities.CrearOrdenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Amazon.Api.Controllers.OrdersController",
+    "Method": "GetOrderId",
+    "RelativePath": "api/Orders/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Amazon.Api.Controllers.OrdersController",
     "Method": "DeleteOrderDtoMapper",
     "RelativePath": "api/Orders/{id}",
     "HttpMethod": "DELETE",
@@ -27,35 +59,19 @@
   },
   {
     "ContainingType": "Amazon.Api.Controllers.OrdersController",
-    "Method": "CheckoutDtoMapper",
-    "RelativePath": "api/Orders/{userId}/checkout",
+    "Method": "IntroduceItemCart",
+    "RelativePath": "api/Orders/Product/{productId}/Order/{orderId}/quantity/{quantity}/cart",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "userId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "Amazon.Api.Controllers.OrdersController",
-    "Method": "AddToCartDtoMapper",
-    "RelativePath": "api/Orders/{userId}/products/{productId}/quantity/{quantity}",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "userId",
+        "Name": "productId",
         "Type": "System.Int32",
         "IsRequired": true
       },
       {
-        "Name": "productId",
+        "Name": "orderId",
         "Type": "System.Int32",
         "IsRequired": true
       },
@@ -113,47 +129,11 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "Amazon.Core.Entities.Payment",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "Amazon.Api.Controllers.OrdersController",
-    "Method": "CreateSimpleOrder",
-    "RelativePath": "api/Orders/user/{userId}/product/{productId}/quantity/{quantity}",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "userId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      },
-      {
-        "Name": "productId",
-        "Type": "System.Int32",
-        "IsRequired": true
-      },
-      {
-        "Name": "quantity",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
     "ReturnTypes": []
   },
   {
     "ContainingType": "Amazon.Api.Controllers.OrdersController",
-    "Method": "RemoveFromCartDtoMapper",
+    "Method": "EliminarItemCarrito",
     "RelativePath": "api/Orders/user/{userId}/products/{productId}",
     "HttpMethod": "DELETE",
     "IsController": true,
@@ -453,7 +433,7 @@
   },
   {
     "ContainingType": "Amazon.api.Controllers.UsersController",
-    "Method": "DebugWallet",
+    "Method": "Wallet",
     "RelativePath": "api/Users/{id}/billetera/llenar/{amount}",
     "HttpMethod": "POST",
     "IsController": true,

@@ -2,11 +2,9 @@
 {
     public class OrderDto
     {
-        public int? Id { get; set; }
-        public decimal TotalAmount { get; set; }
-        public string Status { get; set; }
-        public int UserId { get; set; }
+        public int Id { get; set; }
+        public ICollection<OrderItemDto> OrderItems { get; set; } = new List<OrderItemDto>();
+        public decimal TotalAmount => OrderItems.Sum(item => item.Subtotal);
 
-        public List<OrderItemDto> OrderItems { get; set; } = new();
     }
 }

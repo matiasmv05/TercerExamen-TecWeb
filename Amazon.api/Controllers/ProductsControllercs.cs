@@ -39,7 +39,7 @@ namespace Amazon.api.Controllers
         {
             try
             {
-                var products = await _productRepository.GetAllAsync();
+                var products = await _productRepository.GetAll();
                 var productsDto = _mapper.Map<IEnumerable<ProductDto>>(products);
                 var response = new ApiResponse<IEnumerable<ProductDto>>(productsDto);
                 return Ok(response);
@@ -103,14 +103,14 @@ namespace Amazon.api.Controllers
                 }
                 #endregion
 
-                var seller = await _userRepository.GetByIdAsync(productDto.SellerId);
+                var seller = await _userRepository.GetById(productDto.SellerId);
                 if (seller == null)
                 {
                     return BadRequest(new ApiResponse<string>("El vendedor especificado no existe"));
                 }
 
                 var product = _mapper.Map<Product>(productDto);
-                await _productRepository.AddAsync(product);
+                await _productRepository.Add(product);
 
                 var createdProduct = await _productRepository.GetByIdAsync(product.Id);
 
@@ -154,7 +154,7 @@ namespace Amazon.api.Controllers
                 _mapper.Map(productDto, product);
 
                 //  GUARDAR CAMBIOS
-                await _productRepository.UpdateAsync(product);
+                await _productRepository.Update(product);
 
                 //  OBTENER PRODUCTO ACTUALIZADO
                 var updatedProduct = await _productRepository.GetByIdAsync(id);
@@ -179,7 +179,7 @@ namespace Amazon.api.Controllers
                 if (product == null)
                     return NotFound(new ApiResponse<string>("Producto no encontrado"));
 
-                await _productRepository.DeleteAsync(product);
+                await _productRepository.Delete(product.Id);
                 return NoContent();
             }
             catch (Exception ex)
@@ -269,7 +269,7 @@ namespace Amazon.api.Controllers
                     return NotFound(new ApiResponse<string>("Producto no encontrado"));
 
                 product.Stock = quantity;
-                await _productRepository.UpdateAsync(product);
+                await _productRepository.Update(product);
 
                 var response = new ApiResponse<Product>(product);
                 return Ok(response);
